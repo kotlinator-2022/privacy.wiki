@@ -1,4 +1,4 @@
-# Privacy Policy for College Application Tracker app
+
 ## Effective Date: November 2023
 
 ### Introduction
